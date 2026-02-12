@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pydantic
+pandas
+openpyxl
+google-cloud-aiplatform
+python-dotenv
+python-multipart
+aiofiles
+textblob
+nltk
+scipy
+numpy
+google-cloud-language

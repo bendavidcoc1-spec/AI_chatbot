@@ -1,0 +1,52 @@
+{
+  "fixes": [
+    {
+      "id": "vpn-001",
+      "category": "VPN",
+      "priority": "HIGH",
+      "trigger_keywords": ["vpn", "not", "working", "connect", "connection", "cannot", "offline"],
+      "threshold": 2,
+      "response_template": "🔧 VPN Connection Issues - Quick Fix:\n\n1️⃣ Disconnect from VPN and wait 30 seconds\n2️⃣ Go to Settings → Clear VPN Cache\n3️⃣ Restart your VPN client completely\n4️⃣ Reconnect using your credentials\n5️⃣ Test connection by opening a website\n\n❌ If still not working:\n• Check your internet connection first\n• Try restarting your computer\n• Contact IT with error message details"
+    },
+    {
+      "id": "password-001",
+      "category": "Password",
+      "priority": "HIGH",
+      "trigger_keywords": ["password", "reset", "forgot", "locked", "cannot", "login"],
+      "threshold": 1,
+      "response_template": "🔐 Password Reset Guide:\n\n1️⃣ Go to: https://accounts.company.com/reset\n2️⃣ Enter your Employee ID (e.g., EMP001)\n3️⃣ Choose verification method:\n   • Email verification (most common)\n   • Security questions\n4️⃣ Follow the verification steps\n5️⃣ Create new password:\n   • Minimum 12 characters\n   • Include uppercase, lowercase, numbers, symbols\n6️⃣ Log out and log back in to all systems\n\n💡 Tips:\n• Check spam folder for reset email\n• Password expires every 90 days"
+    },
+    {
+      "id": "email-001",
+      "category": "Email",
+      "priority": "MEDIUM",
+      "trigger_keywords": ["email", "not", "receiving", "inbox", "missing"],
+      "threshold": 2,
+      "response_template": "📧 Email Not Receiving - Troubleshooting:\n\n1️⃣ Check spam/junk folder first\n2️⃣ Add sender to safe senders list\n3️⃣ Clear email cache and restart\n4️⃣ Check storage quota\n5️⃣ Restart email application\n\n❌ If still not working:\n• Provide sender's email address\n• Note when emails stopped arriving"
+    },
+    {
+      "id": "printer-001",
+      "category": "Printer",
+      "priority": "LOW",
+      "trigger_keywords": ["printer", "printing", "stuck", "queue", "paper"],
+      "threshold": 2,
+      "response_template": "🖨️ Printer Issues - Quick Fixes:\n\n1️⃣ Physical checks:\n   • Check for paper jams\n   • Verify paper is loaded\n   • Check toner/ink levels\n\n2️⃣ Clear print queue and restart printer\n3️⃣ Reconnect to network\n\nEstimated time: 5-10 minutes"
+    },
+    {
+      "id": "network-001",
+      "category": "Network",
+      "priority": "HIGH",
+      "trigger_keywords": ["network", "internet", "connection", "wifi", "lan", "offline"],
+      "threshold": 2,
+      "response_template": "🌐 Network Connection Troubleshooting:\n\n1️⃣ Check if other devices can connect\n2️⃣ Restart modem and router (wait 1-2 minutes)\n3️⃣ Check if IP address is assigned\n4️⃣ Test connectivity: ping 8.8.8.8\n5️⃣ Check ethernet cable connections\n\n❌ If widespread issue:\n• Check if others are affected\n• Contact IT immediately"
+    },
+    {
+      "id": "hardware-001",
+      "category": "Hardware",
+      "priority": "MEDIUM",
+      "trigger_keywords": ["laptop", "computer", "broken", "damage", "cracked", "hardware"],
+      "threshold": 2,
+      "response_template": "💻 Hardware Issue Report:\n\n1️⃣ Document the issue with photos\n2️⃣ Find device serial number\n3️⃣ Backup data if possible\n4️⃣ Submit hardware request in IT portal\n5️⃣ Await IT assessment\n\n💡 Typical turnaround: 2-5 business days"
+    }
+  ]
+}

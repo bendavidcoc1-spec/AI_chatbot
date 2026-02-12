@@ -1,0 +1,261 @@
+.dashboard {
+min-height: calc(100vh - 70px);
+padding: 2rem;
+background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.dashboard-container {
+max-width: 900px;
+margin: 0 auto;
+}
+
+.welcome-card {
+background: white;
+border-radius: 20px;
+padding: 2.5rem;
+margin-bottom: 2.5rem;
+box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+.welcome-card h1 {
+background: linear-gradient(135deg, #2563eb, #7c3aed);
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+background-clip: text;
+margin-bottom: 0.8rem;
+font-size: 2.5rem;
+font-weight: 800;
+}
+
+.department {
+color: #6b7280;
+font-size: 1.1rem;
+font-weight: 500;
+}
+
+.progress-indicator {
+display: flex;
+justify-content: space-between;
+margin: 3rem 0;
+position: relative;
+z-index: 1;
+}
+
+.progress-indicator::before {
+content: "";
+position: absolute;
+top: 25px;
+left: 0;
+right: 0;
+height: 3px;
+background: rgba(255, 255, 255, 0.2);
+z-index: 0;
+}
+
+.progress-item {
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 0.8rem;
+position: relative;
+z-index: 1;
+}
+
+.progress-number {
+width: 55px;
+height: 55px;
+border-radius: 50%;
+background: rgba(255, 255, 255, 0.3);
+display: flex;
+align-items: center;
+justify-content: center;
+font-weight: 800;
+color: white;
+border: 3px solid rgba(255, 255, 255, 0.5);
+font-size: 1.3rem;
+transition: 0.3s;
+}
+
+.progress-item.active .progress-number {
+background: linear-gradient(135deg, #2563eb, #7c3aed);
+transform: scale(1.15);
+border-color: white;
+}
+
+.progress-item span {
+color: white;
+font-weight: 700;
+font-size: 0.95rem;
+text-transform: uppercase;
+letter-spacing: 1px;
+}
+
+.step-card {
+background: white;
+border-radius: 20px;
+padding: 3rem;
+box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.step-card h2 {
+color: #1f2937;
+margin-bottom: 2rem;
+display: flex;
+align-items: center;
+gap: 1rem;
+font-size: 2rem;
+font-weight: 800;
+}
+
+.employee-info {
+background: linear-gradient(135deg, #f0f9ff, #f5f3ff);
+padding: 1rem;
+border-radius: 6px;
+margin-bottom: 1.5rem;
+border-left: 4px solid #2563eb;
+}
+
+.input-mode-selector {
+display: flex;
+gap: 1rem;
+margin-bottom: 2rem;
+background: #f0f9ff;
+padding: 1rem;
+border-radius: 12px;
+border: 2px solid #dbeafe;
+}
+
+.mode-btn {
+flex: 1;
+padding: 1rem;
+border: 2px solid #e5e7eb;
+background: white;
+border-radius: 10px;
+font-weight: 700;
+cursor: pointer;
+transition: 0.3s;
+color: #6b7280;
+}
+
+.mode-btn:hover {
+border-color: #2563eb;
+color: #2563eb;
+}
+
+.mode-btn.active {
+background: #2563eb;
+color: white;
+border-color: #2563eb;
+}
+
+.form-group textarea {
+padding: 1.3rem;
+border: 2px solid #e5e7eb;
+border-radius: 15px;
+font-size: 1rem;
+resize: vertical;
+color: #1f2937;
+background: #fafbfc;
+min-height: 200px;
+}
+
+.form-group textarea:focus {
+outline: none;
+border-color: #2563eb;
+background: white;
+}
+
+.form-actions {
+display: flex;
+gap: 1.5rem;
+justify-content: flex-end;
+margin-top: 2rem;
+flex-wrap: wrap;
+}
+
+.btn {
+padding: 1.2rem 2rem;
+border: none;
+border-radius: 12px;
+font-weight: 700;
+font-size: 1rem;
+cursor: pointer;
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 0.6rem;
+transition: 0.25s;
+}
+
+.btn-primary {
+background: #2563eb;
+color: white;
+}
+
+.btn-primary:hover {
+background: #1e40af;
+}
+
+.btn-primary:disabled {
+opacity: 0.6;
+cursor: not-allowed;
+}
+
+.btn-secondary {
+background: #f3f4f6;
+color: #374151;
+}
+
+.btn-secondary:hover {
+background: #e5e7eb;
+}
+
+.error-box {
+background: #fee2e2;
+border: 2px solid #fca5a5;
+border-radius: 12px;
+padding: 1.5rem;
+color: #991b1b;
+display: flex;
+align-items: center;
+gap: 1rem;
+margin-bottom: 2rem;
+}
+
+.success-message,
+.pending-message {
+text-align: center;
+padding: 3rem 2rem;
+}
+
+.success-icon {
+font-size: 4rem;
+color: #10b981;
+margin-bottom: 1rem;
+}
+
+.pending-icon {
+font-size: 4rem;
+margin-bottom: 1rem;
+}
+
+.ticket-details {
+background: #f0f9ff;
+padding: 2rem;
+border-radius: 15px;
+text-align: left;
+margin-top: 2rem;
+}
+
+.ticket-details ul {
+list-style: none;
+display: flex;
+flex-direction: column;
+gap: 1rem;
+}
+
+.ticket-details li {
+color: #374151;
+font-weight: 600;
+}
